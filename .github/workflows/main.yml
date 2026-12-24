@@ -1,0 +1,17 @@
+name: My first CICD in GitHub Action
+
+on:
+   push:
+    branches: main
+
+  jobs:
+    build:
+     run-on: ubuntu-latest
+     
+     steps:
+        - uses: actions/checkout@v4
+
+        - name: My first step
+          run:
+            echo "Hello Dosto Welcome to DevOps class"
+            uname -a
