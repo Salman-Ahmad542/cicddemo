@@ -4,14 +4,14 @@ on:
    push:
     branches: main
 
-  jobs:
+jobs:
     build:
-     run-on: ubuntu-latest
+     runs-on: ubuntu-latest
      
      steps:
         - uses: actions/checkout@v4
 
         - name: My first step
-          run:
+          run: |
             echo "Hello Dosto Welcome to DevOps class"
             uname -a
