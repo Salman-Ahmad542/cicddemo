@@ -2,10 +2,12 @@ name: My first CICD in GitHub Action
 
 on:
    push:
-    branches: main
+    branches: 
+      - main
 
 jobs:
-    build:
+  
+ build:
      runs-on: ubuntu-latest
      
      steps:
